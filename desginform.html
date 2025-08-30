@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+
+        }
+
+        section
+        {
+            height: 100vh;
+            width: 100%;
+            background-color:blueviolet;
+           
+         display: flex;
+            justify-content: center;
+            align-items: center;
+        
+        
+        }
+.image
+{
+    height: 100vh;
+    width: 70%;
+}
+.image img
+{
+   
+    height: 100%;
+    width:70%;
+    position:absolute;
+    left: 0px;
+}
+
+
+.form-section
+{
+    height: 80%;
+    width: 50%;
+    /* background-color: white; */
+    position: absolute;
+    right: 230px;
+    border: 5px solid white;
+    border-radius: 20px;
+    display: flex;
+}
+.left-section
+{
+    height: 100%;
+    width: 50%;
+
+}
+
+.right-section
+{
+    height: 100%;
+    width: 50%;
+    background-color: white;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+   text-align: center;
+    /* justify-content: center; */
+}
+.right-section h1
+{
+    margin-top: 20px;
+}
+.right-section h3
+{
+    margin-top: 20px;
+    font-weight: lighter;
+    padding: 10px;
+    color: grey;
+}
+
+ 
+.icon-div{
+    border: 1px solid rgb(249, 246, 246);
+    padding: 20px;
+    position: relative;
+    top: 20px;
+    /* left: 40px; */
+    background-color: rgb(249, 246, 246);
+    color: black;
+    width: 300px;
+    /* height: 200px; */
+   /* font-size: 10px; */
+  /* gap: 5px;
+  margin: 10px; */
+
+
+
+}
+.icon-div a
+{
+    
+    font-style: none;
+    color: black;
+    margin-right: 10px;
+    text-decoration: none;
+}
+#form
+{
+    /* background-color: aqua; */
+    margin-top: 20px;
+    /* margin-right: 130px; */
+    position: relative;
+    right: 50px;
+}
+label
+{
+    margin-right: 80px;
+}
+
+input
+{
+    width: 220px;
+    margin-left: 50px;
+    height: 40px;
+    border-color: white;
+    
+}
+input:focus{
+      border: 5px solid blueviolet;
+      padding: 3px;
+    }
+
+   button
+   {
+    padding: 10px;
+    width: 250px;
+    margin-left: 80px;
+    margin-top: 30px;
+    background-color: blueviolet;
+    border: 1px solid blueviolet;
+    border-radius: 5px;
+   }
+   .terms
+   {
+    margin-top: 20px;
+    font-size: 10px
+   }
+   .terms a
+   {
+    color: blueviolet;
+    text-decoration: none;
+   }
+   .signin
+   {
+   position: absolute;
+   bottom: 0px;
+   font-size: 10px;
+   
+
+
+   }
+   .signin a
+   {
+    color: blueviolet;
+    text-decoration: none;
+   }
+
+    </style>
+
+   
+</head>
+<body>
+    <section>
+
+        <div class="image">
+            <img src="./eventform/color-1909977_640.webp" alt="">
+        </div>
+
+        <div class="form-section">
+
+            <div class="left-section">
+
+            </div>
+            <div class="right-section">
+
+                
+                    <h1>Access a rich gallary</h1>
+
+                    <h3>Just a last month, 11,253 3D Artists also signed up for <b>poli.co</b></h3>
+
+
+                    <div class="icon-div">
+                    <a href="#">
+                        <i class="fa-brands fa-google"></i>
+                       
+                    </a>
+                    <span>Sign up with Google</span>
+                </div>
+
+                <p>or</p>
+                <form action="" id="form">
+                <label for="email">Email address</label><br> 
+                <input type="email" id="email" placeholder=""><br>
+
+                <label for="password">Password</label><br> 
+                <input type="password" id="password" placeholder=""> <br>
+                <button>Sign up free</button>
+                
+                </form>
+
+                <p class="terms">By signing up I agree to the <a href="#">terms & conditions</a> and <a href="#">Privacy policy</a></p>
+
+
+                <p class="signin">Already a user? <a href="#">Sign in</a></p>
+            </div>
+        </div>
+
+
+
+    </section>
+
+
+</body>
+</html>
